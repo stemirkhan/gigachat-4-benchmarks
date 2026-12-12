@@ -1,0 +1,120 @@
+{
+  "dataset_content_hash": "727f5d0a77a15bb4dc30b9919ff47ec0a99a932aab297bea0727537953554d6d",
+  "evaluation": "Official task-package tests/test.sh in a fresh original Docker image; no model inference",
+  "configuration": {
+    "cpus": 1,
+    "memory_mb": 4096,
+    "network": "none",
+    "verifier_timeout_sec": 3000
+  },
+  "tasks": [
+    {
+      "instance_id": "teng-lin__notebooklm-py-826",
+      "controls_valid": true,
+      "baseline": {
+        "status": "evaluated",
+        "base_commit": "eb7bb45f3071fa9ccc7bdd89d1af92da125382d8",
+        "resolved": false,
+        "reward": 0,
+        "fail_to_pass_ok": false,
+        "pass_to_pass_ok": true,
+        "parsed_counts": {
+          "PASSED": 11,
+          "FAILED": 2,
+          "SKIPPED": 0,
+          "ERROR": 0
+        },
+        "duration_s": 3.053,
+        "container_removed": true
+      },
+      "oracle": {
+        "status": "evaluated",
+        "base_commit": "eb7bb45f3071fa9ccc7bdd89d1af92da125382d8",
+        "resolved": true,
+        "reward": 1,
+        "fail_to_pass_ok": true,
+        "pass_to_pass_ok": true,
+        "parsed_counts": {
+          "PASSED": 13,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0
+        },
+        "duration_s": 2.692,
+        "container_removed": true
+      }
+    },
+    {
+      "instance_id": "langchain-ai__deepagents-3866",
+      "controls_valid": true,
+      "baseline": {
+        "status": "evaluated",
+        "base_commit": "194b638a145d77d9ceed1d9f5ebe36b36fd08c21",
+        "resolved": false,
+        "reward": 0,
+        "fail_to_pass_ok": false,
+        "pass_to_pass_ok": true,
+        "parsed_counts": {
+          "PASSED": 1,
+          "FAILED": 2,
+          "SKIPPED": 0,
+          "ERROR": 0
+        },
+        "duration_s": 26.682,
+        "container_removed": true
+      },
+      "oracle": {
+        "status": "evaluated",
+        "base_commit": "194b638a145d77d9ceed1d9f5ebe36b36fd08c21",
+        "resolved": true,
+        "reward": 1,
+        "fail_to_pass_ok": true,
+        "pass_to_pass_ok": true,
+        "parsed_counts": {
+          "PASSED": 3,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0
+        },
+        "duration_s": 6.973,
+        "container_removed": true
+      }
+    },
+    {
+      "instance_id": "HKUDS__nanobot-4274",
+      "controls_valid": true,
+      "baseline": {
+        "status": "evaluated",
+        "base_commit": "7186039be13dba487d24f2a78031bd94701c802f",
+        "resolved": false,
+        "reward": 0,
+        "fail_to_pass_ok": false,
+        "pass_to_pass_ok": true,
+        "parsed_counts": {
+          "PASSED": 137,
+          "FAILED": 11,
+          "SKIPPED": 0,
+          "ERROR": 0
+        },
+        "duration_s": 3.144,
+        "container_removed": true
+      },
+      "oracle": {
+        "status": "evaluated",
+        "base_commit": "7186039be13dba487d24f2a78031bd94701c802f",
+        "resolved": true,
+        "reward": 1,
+        "fail_to_pass_ok": true,
+        "pass_to_pass_ok": true,
+        "parsed_counts": {
+          "PASSED": 148,
+          "FAILED": 0,
+          "SKIPPED": 0,
+          "ERROR": 0
+        },
+        "duration_s": 3.685,
+        "container_removed": true
+      }
+    }
+  ]
+}

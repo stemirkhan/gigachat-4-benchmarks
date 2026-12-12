@@ -1,0 +1,21 @@
+{
+  "measurements.csv": "424762c9b419438ebd06b681e44ac99f1f0123449450734d10a497b0a2cd2b48",
+  "summary.json": "66f29befcf6f450e1ca4a8b73b26cfb47687b9946f0ee5d9c8961726eee08d4d",
+  "charts/Neucha-OFL.txt": "57638a9fb73f0812b5a3f142efd7f7714e61a0d2c051834a02b6c42bbc114a50",
+  "charts/README.md": "8213227c7c1b7fb5067b220c3117eabd1dcf6d8596f5a90710b3d68495a28ec5",
+  "charts/bi-checks.png": "898957e665260e4d9af7dc733dab2492ed031dce401412fb69dbafe80d490b7a",
+  "charts/bi-checks.svg": "df14fb93c44efbe66a53f1e8b37e63f54474ae72f2bfe8a190fed508a7deceb1",
+  "charts/case-tokens.png": "3612072e11972bc332fa5ebc4e1a1daa64b216db0a60b7fbfca26d6a5b026b94",
+  "charts/case-tokens.svg": "c2224b69ce4ef0565eb1de2b833118c4dbc617de84e945fbb8671fefc76d81d2",
+  "charts/input-by-shell-and-case.png": "3ccc340531d63a47b29a28b303cafebccb25a7afb528908b1b104671a41c0103",
+  "charts/input-by-shell-and-case.svg": "c582871200ebb0eff62ea4dc493ee765218572a5362a3fd56e0f4d7b339e2a77",
+  "charts/plot-data.json": "6b57ef183ec62365de70e024313828bcabb38c045158b8b1b09408b46d3660fa",
+  "charts/shell-results.png": "99ba6352d2839a204a396e32671cc906e1244c7afba95ec410589f07f7494ed2",
+  "charts/shell-results.svg": "5f981a0a1b911f596e750f4f406a2c5df0704af8e96332191a95a8fd328df028",
+  "charts/shell-tokens.png": "710f226d7388e99804f8b715c62c989319cc6e3b68d0a1ca1464831a4b96c5f5",
+  "charts/shell-tokens.svg": "b442337cffc659ddd62355be978f4013772aec0dde3482d5a40fe3213ad05f6d",
+  "charts/time-and-requests.png": "51f3ee9b1c98d44362d3b1062d9927354eab6fc3332fecf52ac1596380f3c2ba",
+  "charts/time-and-requests.svg": "080b88ee881c155920563b952991a047759feaaf0644aaef140d3ad360b7d83d",
+  "quality.png": "9784d51efcb0a9c6bd50cfd9da33d6d64254d30262fc58270f0d12bdb0297ea4",
+  "quality.svg": "238d9a85eda8faf9e53a62bc1134dbbac233948a2bb29103ba4b7756a4fa0e4d"
+}

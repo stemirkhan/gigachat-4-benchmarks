@@ -1,0 +1,17 @@
+ARG BASE
+FROM ${BASE}
+USER root
+WORKDIR /opt/flagship-tools
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund --cache=/tmp/flagship-npm \
+    && mkdir bin \
+    && set -- node_modules/@opencode/cli-linux-x64/bin/* \
+    && test "$#" -eq 1 && test -x "$1" && mv "$1" bin/opencode \
+    && ln -s ../node_modules/.bin/pi bin/pi \
+    && test "$(dsh --version)" = "$(node -p 'require("./package.json").config.inheritedDsh')" \
+    && rm -rf /tmp/flagship-npm
+ENV PATH="/opt/flagship-tools/bin:/opt/flagship-tools/node_modules/.bin:${PATH}"
+RUN cp /opt/run_agent.py /opt/flagship_stock.py
+COPY launch.py /opt/run_agent.py
+WORKDIR /job
+USER analyst

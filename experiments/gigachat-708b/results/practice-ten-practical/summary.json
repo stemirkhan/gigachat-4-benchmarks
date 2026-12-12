@@ -1,0 +1,2871 @@
+{
+  "issues": [],
+  "warnings": [],
+  "provenance": {
+    "baseline_csv_sha256": "424762c9b419438ebd06b681e44ac99f1f0123449450734d10a497b0a2cd2b48",
+    "baseline_ledger_sha256": "ccc680073c60fda8193d662bc98a304ebf42a7e19ff866714b377827e94e371f",
+    "baseline_audit_sha256": "58a06176d336d46676eb8689eb0a7205230fcc77ab8868665afe39d0bb57da9c",
+    "baseline_manifest_sha256": "15eb89cdb4500090a3b4f13da00f36937b79fd58230e4986f1f7b87962624d8e",
+    "ledger_sha256": "7e5582167e346077d8a3b6b19a037d905ee3eb04d3f9a980e8d64efbc12b2e2c",
+    "plan_sha256": "de27aa27eec6a75f70fabb51f68fb627c0b493cf283f98be42dddcfcdbbe99fc",
+    "measurements_sha256": "76570e16ef857cc8eb95bd7d895dd484f12c09064a2844dc1161fa6f51e29236",
+    "episodes_sha256": "dbc19bf34a4ae92ac689a370d18ddcd9f197405a6b18fd424e3bd3da121db65a"
+  },
+  "practice_complete": true,
+  "practice": {
+    "planned": 300,
+    "evaluated": 300,
+    "paired_evaluated": 150,
+    "models": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "planned": 150,
+        "outcomes": {
+          "passed": 109,
+          "failed": 41
+        },
+        "evaluated": 150,
+        "assisted": 1,
+        "functional_passed": 110,
+        "autonomous_completed": 149,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 474.884,
+            "included": 149
+          },
+          "input_tokens_total": {
+            "median": 522841,
+            "included": 147
+          },
+          "output_tokens_recorded": {
+            "median": 18678,
+            "included": 147
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 1,
+          "input_tokens_total": 1,
+          "output_tokens_recorded": 1
+        },
+        "duration_s": {
+          "median": 479.65700000000004,
+          "included": 150
+        },
+        "input_tokens_total": {
+          "median": 518483.5,
+          "included": 148
+        },
+        "output_tokens_recorded": {
+          "median": 18596.5,
+          "included": 148
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "sequential": 5,
+          "solo_parallel_batch": 4,
+          "paired": 141
+        },
+        "technical_episodes": 82,
+        "prestart_handoffs": 3
+      },
+      "deepseek-v4.1-flash": {
+        "planned": 150,
+        "outcomes": {
+          "passed": 130,
+          "failed": 20
+        },
+        "evaluated": 150,
+        "assisted": 0,
+        "functional_passed": 130,
+        "autonomous_completed": 150,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 427.6,
+            "included": 150
+          },
+          "input_tokens_total": {
+            "median": 1082570.0,
+            "included": 150
+          },
+          "output_tokens_recorded": {
+            "median": 28353.5,
+            "included": 150
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 427.6,
+          "included": 150
+        },
+        "input_tokens_total": {
+          "median": 1082570.0,
+          "included": 150
+        },
+        "output_tokens_recorded": {
+          "median": 28353.5,
+          "included": 150
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 7.11635887,
+          "go_allowance_usd_recorded": 4.26981529,
+          "go_billing_receipts": 4854
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.01969175,
+          "go_allowance_usd_recorded": 0.01181505,
+          "go_billing_receipts": 26
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 7.13605062,
+          "go_allowance_usd_recorded": 4.28163034,
+          "go_billing_receipts": 4880
+        },
+        "timing_modes": {
+          "sequential": 7,
+          "paired": 143
+        },
+        "technical_episodes": 2,
+        "prestart_handoffs": 1
+      }
+    },
+    "conditions": [
+      {
+        "family": "bi",
+        "case_id": "case-01",
+        "agent": "pi",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 306.2825,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 479560.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 18144.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 306.2825,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 479560.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 18144.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "sequential": 2,
+          "paired": 8
+        },
+        "technical_episodes": 5,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-01",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 4,
+          "failed": 6
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 4,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 498.9785,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 702719.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 14933.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 498.9785,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 702719.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 14933.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "solo_parallel_batch": 1,
+          "sequential": 1,
+          "paired": 8
+        },
+        "technical_episodes": 3,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-01",
+        "agent": "dsh",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 9,
+          "failed": 1
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 9,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 287.726,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 331045.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 16084.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 287.726,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 331045.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 16084.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "sequential": 1,
+          "solo_parallel_batch": 1,
+          "paired": 8
+        },
+        "technical_episodes": 3,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-02",
+        "agent": "pi",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 8,
+          "failed": 2
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 8,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 348.78650000000005,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 401776.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 18539.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 348.78650000000005,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 401776.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 18539.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "sequential": 1,
+          "paired": 9
+        },
+        "technical_episodes": 2,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-02",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "failed": 2,
+          "passed": 8
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 8,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 399.608,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 473618,
+            "included": 9
+          },
+          "output_tokens_recorded": {
+            "median": 13353,
+            "included": 9
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 399.608,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 473618,
+          "included": 9
+        },
+        "output_tokens_recorded": {
+          "median": 13353,
+          "included": 9
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-02",
+        "agent": "dsh",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 365.08299999999997,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 349542.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 18047.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 365.08299999999997,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 349542.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 18047.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 9,
+          "solo_parallel_batch": 1
+        },
+        "technical_episodes": 6,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-03",
+        "agent": "pi",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 3,
+          "failed": 7
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 3,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 800.8,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 498136.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 22321.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 800.8,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 498136.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 22321.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 13,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-03",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 7,
+          "failed": 3
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 7,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 788.9665,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 536879,
+            "included": 9
+          },
+          "output_tokens_recorded": {
+            "median": 12920,
+            "included": 9
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 788.9665,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 536879,
+          "included": 9
+        },
+        "output_tokens_recorded": {
+          "median": 12920,
+          "included": 9
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 11,
+        "prestart_handoffs": 1
+      },
+      {
+        "family": "bi",
+        "case_id": "case-03",
+        "agent": "dsh",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "failed": 7,
+          "passed": 3
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 3,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 707.5185,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 314167.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 19054.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 707.5185,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 314167.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 19054.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 7,
+        "prestart_handoffs": 1
+      },
+      {
+        "family": "ticket_history",
+        "case_id": "ticket_history",
+        "agent": "pi",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 9,
+          "failed": 1
+        },
+        "evaluated": 10,
+        "assisted": 1,
+        "functional_passed": 10,
+        "autonomous_completed": 9,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 781.448,
+            "included": 9
+          },
+          "input_tokens_total": {
+            "median": 794858,
+            "included": 9
+          },
+          "output_tokens_recorded": {
+            "median": 22218,
+            "included": 9
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 1,
+          "input_tokens_total": 1,
+          "output_tokens_recorded": 1
+        },
+        "duration_s": {
+          "median": 790.909,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 750446.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 22184.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 2,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "ticket_history",
+        "case_id": "ticket_history",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "failed": 3,
+          "passed": 7
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 7,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 492.8845,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 797349.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 16369.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 492.8845,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 797349.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 16369.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 9,
+          "solo_parallel_batch": 1
+        },
+        "technical_episodes": 6,
+        "prestart_handoffs": 1
+      },
+      {
+        "family": "ticket_history",
+        "case_id": "ticket_history",
+        "agent": "dsh",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 7,
+          "failed": 3
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 7,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 813.6595,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 1166407.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 21604.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 813.6595,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 1166407.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 21604.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 7,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "frontend",
+        "case_id": "frontend",
+        "agent": "pi",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "failed": 3,
+          "passed": 7
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 7,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 558.354,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 565921.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 29860.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 558.354,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 565921.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 29860.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 4,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "frontend",
+        "case_id": "frontend",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 9,
+          "failed": 1
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 9,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 693.1469999999999,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 804500.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 23646.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 693.1469999999999,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 804500.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 23646.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 5,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "frontend",
+        "case_id": "frontend",
+        "agent": "dsh",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 10,
+        "outcomes": {
+          "passed": 8,
+          "failed": 2
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 8,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 621.5185,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 884071.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 21007.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 621.5185,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 884071.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 21007.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 8,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-01",
+        "agent": "pi",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 9,
+          "failed": 1
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 9,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 210.098,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 514825.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 12139.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 210.098,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 514825.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 12139.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.17323634,
+          "go_allowance_usd_recorded": 0.10394175,
+          "go_billing_receipts": 217
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.17323634,
+          "go_allowance_usd_recorded": 0.10394175,
+          "go_billing_receipts": 217
+        },
+        "timing_modes": {
+          "sequential": 2,
+          "paired": 8
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-01",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 212.54399999999998,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 472486.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 13504.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 212.54399999999998,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 472486.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 13504.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.18254032,
+          "go_allowance_usd_recorded": 0.10952434,
+          "go_billing_receipts": 239
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.01969175,
+          "go_allowance_usd_recorded": 0.01181505,
+          "go_billing_receipts": 26
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.20223207,
+          "go_allowance_usd_recorded": 0.12133938999999999,
+          "go_billing_receipts": 265
+        },
+        "timing_modes": {
+          "sequential": 2,
+          "paired": 8
+        },
+        "technical_episodes": 1,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-01",
+        "agent": "dsh",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 308.68399999999997,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 783833.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 25578.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 308.68399999999997,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 783833.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 25578.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.27653252,
+          "go_allowance_usd_recorded": 0.16591938,
+          "go_billing_receipts": 222
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.27653252,
+          "go_allowance_usd_recorded": 0.16591938,
+          "go_billing_receipts": 222
+        },
+        "timing_modes": {
+          "sequential": 2,
+          "paired": 8
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-02",
+        "agent": "pi",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 507.9265,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 1599678.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 29038.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 507.9265,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 1599678.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 29038.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.71612431,
+          "go_allowance_usd_recorded": 0.42967459,
+          "go_billing_receipts": 435
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.71612431,
+          "go_allowance_usd_recorded": 0.42967459,
+          "go_billing_receipts": 435
+        },
+        "timing_modes": {
+          "sequential": 1,
+          "paired": 9
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-02",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 651.158,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 2492193.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 44372.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 651.158,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 2492193.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 44372.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.83981457,
+          "go_allowance_usd_recorded": 0.50388876,
+          "go_billing_receipts": 433
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.83981457,
+          "go_allowance_usd_recorded": 0.50388876,
+          "go_billing_receipts": 433
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-02",
+        "agent": "dsh",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 714.2325,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 3883384.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 52151.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 714.2325,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 3883384.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 52151.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.97317838,
+          "go_allowance_usd_recorded": 0.58390698,
+          "go_billing_receipts": 428
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.97317838,
+          "go_allowance_usd_recorded": 0.58390698,
+          "go_billing_receipts": 428
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-03",
+        "agent": "pi",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 6,
+          "failed": 4
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 6,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 392.1175,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 837858.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 24730.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 392.1175,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 837858.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 24730.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.35830687,
+          "go_allowance_usd_recorded": 0.21498418,
+          "go_billing_receipts": 318
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.35830687,
+          "go_allowance_usd_recorded": 0.21498418,
+          "go_billing_receipts": 318
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 1,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-03",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "failed": 6,
+          "passed": 4
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 4,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 464.822,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 1675202.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 34028.0,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 464.822,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 1675202.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 34028.0,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.57260869,
+          "go_allowance_usd_recorded": 0.34356526,
+          "go_billing_receipts": 336
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.57260869,
+          "go_allowance_usd_recorded": 0.34356526,
+          "go_billing_receipts": 336
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "bi",
+        "case_id": "case-03",
+        "agent": "dsh",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "failed": 9,
+          "passed": 1
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 1,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 630.2,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 2209029.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 46842.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 630.2,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 2209029.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 46842.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.63235168,
+          "go_allowance_usd_recorded": 0.37941091,
+          "go_billing_receipts": 366
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.63235168,
+          "go_allowance_usd_recorded": 0.37941091,
+          "go_billing_receipts": 366
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "ticket_history",
+        "case_id": "ticket_history",
+        "agent": "pi",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 214.4615,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 296835.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 15248.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 214.4615,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 296835.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 15248.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.15583437,
+          "go_allowance_usd_recorded": 0.0935007,
+          "go_billing_receipts": 128
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.15583437,
+          "go_allowance_usd_recorded": 0.0935007,
+          "go_billing_receipts": 128
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "ticket_history",
+        "case_id": "ticket_history",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 328.95500000000004,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 810608.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 20328.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 328.95500000000004,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 810608.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 20328.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.22449578,
+          "go_allowance_usd_recorded": 0.13469746999999999,
+          "go_billing_receipts": 301
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.22449578,
+          "go_allowance_usd_recorded": 0.13469746999999999,
+          "go_billing_receipts": 301
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "ticket_history",
+        "case_id": "ticket_history",
+        "agent": "dsh",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 355.996,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 724614.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 24687.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 355.996,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 724614.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 24687.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.26912337,
+          "go_allowance_usd_recorded": 0.16147411,
+          "go_billing_receipts": 252
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.26912337,
+          "go_allowance_usd_recorded": 0.16147411,
+          "go_billing_receipts": 252
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "frontend",
+        "case_id": "frontend",
+        "agent": "pi",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 441.00300000000004,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 943497.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 47528.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 441.00300000000004,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 943497.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 47528.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.40066348,
+          "go_allowance_usd_recorded": 0.24039812,
+          "go_billing_receipts": 254
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.40066348,
+          "go_allowance_usd_recorded": 0.24039812,
+          "go_billing_receipts": 254
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "frontend",
+        "case_id": "frontend",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 616.8505,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 1600488.0,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 54953.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 616.8505,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 1600488.0,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 54953.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.5380510000000001,
+          "go_allowance_usd_recorded": 0.32283048999999997,
+          "go_billing_receipts": 367
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.5380510000000001,
+          "go_allowance_usd_recorded": 0.32283048999999997,
+          "go_billing_receipts": 367
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 1
+      },
+      {
+        "family": "frontend",
+        "case_id": "frontend",
+        "agent": "dsh",
+        "model": "deepseek-v4.1-flash",
+        "planned": 10,
+        "outcomes": {
+          "passed": 10
+        },
+        "evaluated": 10,
+        "assisted": 0,
+        "functional_passed": 10,
+        "autonomous_completed": 10,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 863.873,
+            "included": 10
+          },
+          "input_tokens_total": {
+            "median": 3808084.5,
+            "included": 10
+          },
+          "output_tokens_recorded": {
+            "median": 76399.5,
+            "included": 10
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 863.873,
+          "included": 10
+        },
+        "input_tokens_total": {
+          "median": 3808084.5,
+          "included": 10
+        },
+        "output_tokens_recorded": {
+          "median": 76399.5,
+          "included": 10
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.80349719,
+          "go_allowance_usd_recorded": 0.48209825,
+          "go_billing_receipts": 558
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.80349719,
+          "go_allowance_usd_recorded": 0.48209825,
+          "go_billing_receipts": 558
+        },
+        "timing_modes": {
+          "paired": 10
+        },
+        "technical_episodes": 0,
+        "prestart_handoffs": 0
+      }
+    ]
+  },
+  "swe": {
+    "planned": 36,
+    "evaluated": 4,
+    "paired_evaluated": 2,
+    "models": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "planned": 18,
+        "outcomes": {
+          "failed": 1,
+          "passed": 1,
+          "not_run": 16
+        },
+        "evaluated": 2,
+        "assisted": 0,
+        "functional_passed": 1,
+        "autonomous_completed": 2,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 400.463,
+            "included": 2
+          },
+          "input_tokens_total": {
+            "median": 1433318.5,
+            "included": 2
+          },
+          "output_tokens_recorded": {
+            "median": 17061.5,
+            "included": 2
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 400.463,
+          "included": 2
+        },
+        "input_tokens_total": {
+          "median": 1433318.5,
+          "included": 2
+        },
+        "output_tokens_recorded": {
+          "median": 17061.5,
+          "included": 2
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 2
+        },
+        "technical_episodes": 2,
+        "prestart_handoffs": 0
+      },
+      "deepseek-v4.1-flash": {
+        "planned": 18,
+        "outcomes": {
+          "failed": 1,
+          "passed": 1,
+          "not_run": 16
+        },
+        "evaluated": 2,
+        "assisted": 0,
+        "functional_passed": 1,
+        "autonomous_completed": 2,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 421.211,
+            "included": 2
+          },
+          "input_tokens_total": {
+            "median": 1888231.0,
+            "included": 2
+          },
+          "output_tokens_recorded": {
+            "median": 21635.5,
+            "included": 2
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 421.211,
+          "included": 2
+        },
+        "input_tokens_total": {
+          "median": 1888231.0,
+          "included": 2
+        },
+        "output_tokens_recorded": {
+          "median": 21635.5,
+          "included": 2
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.05993908,
+          "go_allowance_usd_recorded": 0.03596344,
+          "go_billing_receipts": 66
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.11649385999999999,
+          "go_allowance_usd_recorded": 0.06989634,
+          "go_billing_receipts": 120
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.17643293999999998,
+          "go_allowance_usd_recorded": 0.10585978,
+          "go_billing_receipts": 186
+        },
+        "timing_modes": {
+          "paired": 2
+        },
+        "technical_episodes": 2,
+        "prestart_handoffs": 0
+      }
+    },
+    "conditions": [
+      {
+        "family": "swe",
+        "case_id": "teng-lin__notebooklm-py-826",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 9,
+        "outcomes": {
+          "failed": 1,
+          "not_run": 8
+        },
+        "evaluated": 1,
+        "assisted": 0,
+        "functional_passed": 0,
+        "autonomous_completed": 1,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 506.944,
+            "included": 1
+          },
+          "input_tokens_total": {
+            "median": 1328718,
+            "included": 1
+          },
+          "output_tokens_recorded": {
+            "median": 24348,
+            "included": 1
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 506.944,
+          "included": 1
+        },
+        "input_tokens_total": {
+          "median": 1328718,
+          "included": 1
+        },
+        "output_tokens_recorded": {
+          "median": 24348,
+          "included": 1
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 1
+        },
+        "technical_episodes": 1,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "swe",
+        "case_id": "langchain-ai__deepagents-3866",
+        "agent": "opencode",
+        "model": "GigaChat/GigaChat-4-708B-A41",
+        "planned": 9,
+        "outcomes": {
+          "passed": 1,
+          "not_run": 8
+        },
+        "evaluated": 1,
+        "assisted": 0,
+        "functional_passed": 1,
+        "autonomous_completed": 1,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 293.982,
+            "included": 1
+          },
+          "input_tokens_total": {
+            "median": 1537919,
+            "included": 1
+          },
+          "output_tokens_recorded": {
+            "median": 9775,
+            "included": 1
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 293.982,
+          "included": 1
+        },
+        "input_tokens_total": {
+          "median": 1537919,
+          "included": 1
+        },
+        "output_tokens_recorded": {
+          "median": 9775,
+          "included": 1
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "timing_modes": {
+          "paired": 1
+        },
+        "technical_episodes": 1,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "swe",
+        "case_id": "teng-lin__notebooklm-py-826",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 9,
+        "outcomes": {
+          "failed": 1,
+          "not_run": 8
+        },
+        "evaluated": 1,
+        "assisted": 0,
+        "functional_passed": 0,
+        "autonomous_completed": 1,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 623.416,
+            "included": 1
+          },
+          "input_tokens_total": {
+            "median": 3285138,
+            "included": 1
+          },
+          "output_tokens_recorded": {
+            "median": 33902,
+            "included": 1
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 623.416,
+          "included": 1
+        },
+        "input_tokens_total": {
+          "median": 3285138,
+          "included": 1
+        },
+        "output_tokens_recorded": {
+          "median": 33902,
+          "included": 1
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.04666323,
+          "go_allowance_usd_recorded": 0.02799794,
+          "go_billing_receipts": 47
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.10512645,
+          "go_allowance_usd_recorded": 0.06307589,
+          "go_billing_receipts": 99
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.15178967999999998,
+          "go_allowance_usd_recorded": 0.09107383,
+          "go_billing_receipts": 146
+        },
+        "timing_modes": {
+          "paired": 1
+        },
+        "technical_episodes": 1,
+        "prestart_handoffs": 0
+      },
+      {
+        "family": "swe",
+        "case_id": "langchain-ai__deepagents-3866",
+        "agent": "opencode",
+        "model": "deepseek-v4.1-flash",
+        "planned": 9,
+        "outcomes": {
+          "passed": 1,
+          "not_run": 8
+        },
+        "evaluated": 1,
+        "assisted": 0,
+        "functional_passed": 1,
+        "autonomous_completed": 1,
+        "autonomous_metrics": {
+          "duration_s": {
+            "median": 219.006,
+            "included": 1
+          },
+          "input_tokens_total": {
+            "median": 491324,
+            "included": 1
+          },
+          "output_tokens_recorded": {
+            "median": 9369,
+            "included": 1
+          }
+        },
+        "assisted_metrics_included": {
+          "duration_s": 0,
+          "input_tokens_total": 0,
+          "output_tokens_recorded": 0
+        },
+        "duration_s": {
+          "median": 219.006,
+          "included": 1
+        },
+        "input_tokens_total": {
+          "median": 491324,
+          "included": 1
+        },
+        "output_tokens_recorded": {
+          "median": 9369,
+          "included": 1
+        },
+        "go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.01327585,
+          "go_allowance_usd_recorded": 0.0079655,
+          "go_billing_receipts": 19
+        },
+        "pending_go_billing": {
+          "go_cost_usd_recorded": null,
+          "go_list_cost_usd_recorded": null,
+          "go_allowance_usd_recorded": null,
+          "go_billing_receipts": null
+        },
+        "technical_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.01136741,
+          "go_allowance_usd_recorded": 0.0068204500000000005,
+          "go_billing_receipts": 21
+        },
+        "all_known_go_billing": {
+          "go_cost_usd_recorded": 0,
+          "go_list_cost_usd_recorded": 0.02464326,
+          "go_allowance_usd_recorded": 0.01478595,
+          "go_billing_receipts": 40
+        },
+        "timing_modes": {
+          "paired": 1
+        },
+        "technical_episodes": 1,
+        "prestart_handoffs": 0
+      }
+    ]
+  }
+}

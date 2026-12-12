@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "measurements.csv": "76570e16ef857cc8eb95bd7d895dd484f12c09064a2844dc1161fa6f51e29236",
+    "summary.json": "e2f31d7a63681465f9faa284176f55e4d084b09617e0449d88786f4d405f2c03"
+  },
+  "outputs": {
+    "README.md": "21d0d1fb4730af5633aa223511c841c25d88dbeca61738c30139893c32d385e1",
+    "case-tokens.png": "2854c86125480e1b6b8addfb03ecc2337fc0f984281ab489f23ba92d709debab",
+    "case-tokens.svg": "b6b05dc0423e2377556530de2f4681d36f6d96f9117d58d9e303132ccf678458",
+    "plot-data.json": "2bf53fcaa0449738eafa6dfc1e452d2817dcd061ee13225b15f618b63beeda13",
+    "shell-results.png": "a85c63f121abc1781a689896072b8db3cae7e50354e66a9739072a0d3d6b7c95",
+    "shell-results.svg": "e621c28425a3644e843dfcf64518e19ac286a9ef8d3a18963ee018b47593f5d5",
+    "time-and-requests.png": "749d985bb0dcac24e7c606e4d82b35a6dae0aef6f6a25ab232c96d1c27a641c0",
+    "time-and-requests.svg": "5f8406e1c19141eed2cefbc9a555336ee3d8d3ed0f29e1d141a13b137bf94d75"
+  }
+}

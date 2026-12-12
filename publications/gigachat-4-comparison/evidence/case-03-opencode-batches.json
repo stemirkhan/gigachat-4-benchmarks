@@ -1,0 +1,94 @@
+{
+  "case": "case-03",
+  "model": "deepseek-v4.1-flash",
+  "agent": "opencode",
+  "source_measurements_sha256": "7c2a9dd9971956896bca3e3b2fdd0d47eef07c373e900a7fb02d6da3aa3e6ce8",
+  "definition": "In each archived stdout.log, select tool_use events for part.tool=execute in a terminal state (completed or error), deduplicate by part.id, then count completed superset.* entries in part.state.metadata.metadata.toolCalls. multi_superset counts execute events with at least two such entries.",
+  "totals": {
+    "execute": 215,
+    "multi_superset": 136,
+    "superset_calls": 593
+  },
+  "runs": [
+    {
+      "attempt_id": "hosted-opencode-bi-b7588430920a",
+      "repeat": 1,
+      "stdout_sha256": "cee65905f48f587284fe055e7157152b5ab3b077e98f7b89241b9ccaca420d69",
+      "execute": 17,
+      "multi_superset": 14,
+      "superset_calls": 69
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-e46362b22f34",
+      "repeat": 2,
+      "stdout_sha256": "6674108206d4d2a27e48b57163b80120af9869aaa216a7e69ea6dc192e246b9e",
+      "execute": 24,
+      "multi_superset": 14,
+      "superset_calls": 47
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-2266550d8a7d",
+      "repeat": 3,
+      "stdout_sha256": "6543b2dec5e0c350c9222e7ddeeff5ea67afa94e4e1965f568d620c3c2aedacc",
+      "execute": 19,
+      "multi_superset": 9,
+      "superset_calls": 42
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-c7316b46d55c",
+      "repeat": 4,
+      "stdout_sha256": "850330735d8e7a142b1c64eb3d44c8678692432da2093ba8a9126856f08e3720",
+      "execute": 19,
+      "multi_superset": 15,
+      "superset_calls": 66
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-fd225043cc6f",
+      "repeat": 5,
+      "stdout_sha256": "129febcf1145009bfb77bbea82be675787acc864f137a206f3a46c511c72336c",
+      "execute": 27,
+      "multi_superset": 15,
+      "superset_calls": 68
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-c22ca04ea6e9",
+      "repeat": 6,
+      "stdout_sha256": "1bb58d86ecb88ca6f730c8bf03d8ddf9391eabe66a16c2f1dd5458044afea7fc",
+      "execute": 20,
+      "multi_superset": 11,
+      "superset_calls": 43
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-5201785d3f41",
+      "repeat": 7,
+      "stdout_sha256": "829e4d51d6df39da5a25ee3ba55fd66bb4efaf40e50bd8659708e656e4552b86",
+      "execute": 19,
+      "multi_superset": 13,
+      "superset_calls": 62
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-b6f042f8d308",
+      "repeat": 8,
+      "stdout_sha256": "7c5649360be275ea35fb0aca42f010e540b85d3c75623b1a7bc1ddd5a2dae91b",
+      "execute": 34,
+      "multi_superset": 19,
+      "superset_calls": 85
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-77bd33e38e9f",
+      "repeat": 9,
+      "stdout_sha256": "0986265170f8db3155463dbc0b48373a273cd7b0d144d1d7ee56b9bd04fe5dab",
+      "execute": 20,
+      "multi_superset": 15,
+      "superset_calls": 68
+    },
+    {
+      "attempt_id": "hosted-opencode-bi-6adf1bdf26be",
+      "repeat": 10,
+      "stdout_sha256": "f6ebea5a158877e31c89424cb83dd057bae7cb36205e93315af109fed82e3b81",
+      "execute": 16,
+      "multi_superset": 11,
+      "superset_calls": 43
+    }
+  ]
+}

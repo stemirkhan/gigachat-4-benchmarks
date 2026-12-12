@@ -1,0 +1,6 @@
+*
+!Containerfile
+!Containerfile.swe
+!package.json
+!package-lock.json
+!launch.py

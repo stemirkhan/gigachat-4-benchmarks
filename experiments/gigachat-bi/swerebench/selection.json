@@ -1,0 +1,203 @@
+{
+  "selection_version": 2,
+  "frozen_at": "2026-11-29T08:31:26.689189+00:00",
+  "dataset": {
+    "name": "ibragim-badertdinov/swe-rebench-07-2026",
+    "version": "4.0.0",
+    "revision": 5,
+    "content_hash": "727f5d0a77a15bb4dc30b9919ff47ec0a99a932aab297bea0727537953554d6d",
+    "task_count": 111,
+    "manifest_sha256": "a368cbc4f2ec78c128c3684dce6935fde210150110c0da969a103045f44a5e5a"
+  },
+  "official_code": {
+    "repository": "https://github.com/harbor-framework/harbor",
+    "commit": "cf4bd0043f4e3a91847edf1b799343caf74cf182",
+    "version": "0.27.0",
+    "client_distribution": "harbor-framework-client==0.3.0",
+    "api_version": "2026-09-10.preview"
+  },
+  "criteria": {
+    "python_repository_cohort": [
+      "HKUDS__nanobot",
+      "agno-agi__agno",
+      "harbor-framework__harbor",
+      "langchain-ai__deepagents",
+      "livekit__agents",
+      "ludo-technologies__pyscn",
+      "marimo-team__marimo",
+      "mozilla-ai__any-llm",
+      "open-jarvis__OpenJarvis",
+      "pydantic__pydantic-ai",
+      "tashfeenahmed__freellmapi",
+      "teng-lin__notebooklm-py"
+    ],
+    "requires": "linux/amd64, declared PYTHON_VERSION, verifier and solution files, image compressed size <=1GiB",
+    "rank": "ascending sha256(UTF8(salt + instance_id)); one instance per repository",
+    "salt": "gigachat-swerebench-july2026-v1\n",
+    "count": 3,
+    "not_used": [
+      "solution patch",
+      "test patch contents",
+      "model results",
+      "leaderboard task success rates"
+    ],
+    "substitution_rule": "Before any model inference, a task whose official empty-patch control does not fail or whose official oracle does not pass is recorded with its diagnostics and replaced by the next eligible hash-ranked task from a repository not otherwise selected; no replacement uses model performance."
+  },
+  "selected": [
+    {
+      "instance_id": "teng-lin__notebooklm-py-826",
+      "rank": "117a93948f949f62e2344ec6e090fb14c0d22512d1f411bf6f5cf42ea26e8476",
+      "task_version_id": "acd233a1-64e2-4061-ac0b-444ed90ca2bb",
+      "package_version": "3.0.0",
+      "package_revision": 4,
+      "content_hash": "9d65f76d3b8016b271d0cb74e43e8af12713f14e6006130d2f384bd023b47145",
+      "archive_sha256": "8b526565d9f98be6338325b9a4d50c2b2f47c4521bd2d19ec134ca2dcfe361be",
+      "image": "docker.io/swerebenchv2/teng-lin__notebooklm-py-826:v0.3.2@sha256:4928c60b1d6735957b40481abf8e1370e67c01369c9e810fd7fe70338cee20b5",
+      "image_compressed_bytes": 342222195,
+      "working_dir": "/notebooklm-py",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "base_commit": "eb7bb45f3071fa9ccc7bdd89d1af92da125382d8",
+      "language": "python",
+      "verifier_timeout_sec": 3000,
+      "agent_timeout_sec": 3000,
+      "official_verifier_command": "uv run pytest -v --color=no --junitxml=/tmp/rebench-test-results.xml tests/integration/concurrency/test_refresh_cmd_race.py tests/unit/test_refresh_lock_registry.py; status=$?; cat /tmp/rebench-test-results.xml 2>/dev/null || true; exit $status",
+      "offline_runtime": {
+        "python": "3.13.14",
+        "dependency_activation": "none for official verifier"
+      }
+    },
+    {
+      "instance_id": "langchain-ai__deepagents-3866",
+      "rank": "2640c99fea68ec8c2f3e9f3593ae80535109868ee95e481b39c3b3485b600ad4",
+      "task_version_id": "4783185b-0351-481b-b8d5-a2f681a4f7e3",
+      "package_version": "3.0.0",
+      "package_revision": 4,
+      "content_hash": "2359c4d9d6c9f77217f146583b0838a53e41c1eb0a3975995e01329333be35d1",
+      "archive_sha256": "34afa8c56bf91feee12ce4cdb4d5f620fd9c7a604eed343a8f9db4aa735c3866",
+      "image": "docker.io/swerebenchv2/langchain-ai__deepagents-3866:v0.3.2@sha256:2ea91b434d7848d20949cde2c79e4cbaa8223002b5d3f23b2a340208a725c35e",
+      "image_compressed_bytes": 468529037,
+      "working_dir": "/deepagents",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "base_commit": "194b638a145d77d9ceed1d9f5ebe36b36fd08c21",
+      "language": "python",
+      "verifier_timeout_sec": 3000,
+      "agent_timeout_sec": 3000,
+      "official_verifier_command": "cd /deepagents/libs/deepagents && uv run --group test pytest -v --color=no --junitxml=/tmp/rebench-test-results.xml tests/unit_tests/test_middleware.py tests/unit_tests/test_middleware_async.py tests/unit_tests/test_permissions.py -k \"test_glob_timeout_returns_error_message or test_glob_timeout_does_not_stall_subsequent_calls or test_glob_surfaces_backend_exception_as_error or test_glob_backend_timeouterror_not_misreported_as_glob_timeout or test_glob_surfaces_backend_exception_as_error_async or test_glob_backend_timeouterror_not_misreported_as_glob_timeout_async or test_sync_glob_rejects_when_timed_out_workers_are_saturated\"; status=$?; cat /tmp/rebench-test-results.xml 2>/dev/null || true; exit $status",
+      "offline_runtime": {
+        "python": "3.13.14",
+        "dependency_activation": "none for official verifier"
+      }
+    },
+    {
+      "instance_id": "HKUDS__nanobot-4274",
+      "rank": "3970a124276a926514e536206925aaf13721b9e2ae6ecb771a62e7d51d085e42",
+      "task_version_id": "a48e92d5-a20a-41cf-a1fd-f1e6e65564bd",
+      "package_version": "3.0.0",
+      "package_revision": 4,
+      "content_hash": "08401f2eb8cdd114365e9edd4a9ef6385bbf09b6be62feefc8621dbfd837d9dd",
+      "archive_sha256": "9d20ce1963abfcc5abd7a7ab662298ab165ca007d9c38af52dac50973b6878a0",
+      "image": "docker.io/swerebenchv2/hkuds__nanobot-4274:v0.3.2@sha256:aeaaec9c936fc88a84ce61c6af2afc01122b623a9ddfbe5a6dee1727edbc7c79",
+      "image_compressed_bytes": 483875227,
+      "working_dir": "/nanobot",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240,
+      "base_commit": "7186039be13dba487d24f2a78031bd94701c802f",
+      "language": "python",
+      "verifier_timeout_sec": 3000,
+      "agent_timeout_sec": 3000,
+      "official_verifier_command": "cd /nanobot && python -m pytest tests/agent/test_consolidate_offset.py tests/agent/test_consolidator.py tests/agent/test_context_prompt_cache.py tests/agent/test_loop_consolidation_tokens.py tests/agent/test_memory_store.py -v --color=no --junitxml=/tmp/rebench-test-results.xml; status=$?; cat /tmp/rebench-test-results.xml 2>/dev/null || true; exit $status",
+      "offline_runtime": {
+        "python": "3.13.14",
+        "dependency_activation": "none for official verifier"
+      }
+    }
+  ],
+  "technical_exclusions": [
+    {
+      "task_name": "harbor-framework__harbor-1764",
+      "reasons": [
+        "compressed_image_exceeds_1GiB"
+      ]
+    },
+    {
+      "task_name": "ludo-technologies__pyscn-500",
+      "reasons": [
+        "no_python_runtime_declared"
+      ]
+    },
+    {
+      "task_name": "ludo-technologies__pyscn-548",
+      "reasons": [
+        "no_python_runtime_declared"
+      ]
+    },
+    {
+      "task_name": "marimo-team__marimo-9754",
+      "reasons": [
+        "compressed_image_exceeds_1GiB"
+      ]
+    },
+    {
+      "task_name": "marimo-team__marimo-9766",
+      "reasons": [
+        "compressed_image_exceeds_1GiB"
+      ]
+    },
+    {
+      "task_name": "pydantic__pydantic-ai-5580",
+      "reasons": [
+        "compressed_image_exceeds_1GiB"
+      ]
+    },
+    {
+      "task_name": "pydantic__pydantic-ai-5842",
+      "reasons": [
+        "compressed_image_exceeds_1GiB"
+      ]
+    },
+    {
+      "task_name": "tashfeenahmed__freellmapi-289",
+      "reasons": [
+        "no_python_runtime_declared"
+      ]
+    }
+  ],
+  "selection_change": "Parent fixed paid cohort size to three to preserve official 3000-second timeouts within the one-rental budget.",
+  "reserves": [
+    {
+      "instance_id": "livekit__agents-5944",
+      "rank": "8ea9b3d427b758549748fef0ebd6b9d848ad7fe5ac2e08d8255c648423328fa1",
+      "task_version_id": "1ed0441f-9502-4b6c-8f42-ab2f384a8dbd",
+      "package_version": "3.0.0",
+      "package_revision": 4,
+      "content_hash": "a52c69ff81376627f6ca39373473e0e3d0498e5018a7f68f887779553f53d473",
+      "archive_sha256": "1b778a8cd1ed1da87459b7bde70f014ba965ccd58d24cb04e315251dd83bb943",
+      "image": "docker.io/swerebenchv2/livekit__agents-5944:v0.3.2@sha256:6b4db7b2ff20b39a560289b25509d5eef06fc32f5eb3020343a1266c719cd756",
+      "image_compressed_bytes": 771163646,
+      "working_dir": "/agents",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240
+    },
+    {
+      "instance_id": "open-jarvis__OpenJarvis-465",
+      "rank": "9dd8136e1036d26501689122b0fa5c66bd377cfbb4379f7db848f7d4c244769c",
+      "task_version_id": "c8cef054-9721-45ba-aa45-fbe93b19adaf",
+      "package_version": "3.0.0",
+      "package_revision": 4,
+      "content_hash": "0e0981d9b75c0a756dc2b756e59966cecf5b5abb5f7e96cf72f90ac6cf00e902",
+      "archive_sha256": "94a9391072494c216f469aaca43d52ce3029e8f3d98da4b4a0e196b1e8f5c76a",
+      "image": "docker.io/swerebenchv2/open-jarvis__openjarvis-465:v0.3.2@sha256:892bb8905fed4c7156583eb4daba6a582621dd6d31f8bd277d0c1fc5c7c5734b",
+      "image_compressed_bytes": 550912608,
+      "working_dir": "/OpenJarvis",
+      "cpus": 1,
+      "memory_mb": 4096,
+      "storage_mb": 10240
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "gigachat-708b-harnesses",
+  "version": "1.0.0",
+  "private": true,
+  "os": ["linux"],
+  "cpu": ["x64"],
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.8.0",
+    "@opencode/cli-linux-x64": "2.4.5"
+  },
+  "config": {
+    "inheritedDsh": "0.2.2-rc.5"
+  }
+}

@@ -1,0 +1,7 @@
+ARG TOOLS
+ARG BASE
+FROM ${TOOLS} AS tools
+FROM ${BASE}
+COPY --from=tools /opt/flagship-tools/bin/opencode /usr/local/bin/opencode
+COPY --from=tools /opt/flagship_stock.py /opt/flagship_stock.py
+COPY --from=tools /opt/run_agent.py /opt/run_agent.py

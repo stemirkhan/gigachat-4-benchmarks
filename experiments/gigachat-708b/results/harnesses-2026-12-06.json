@@ -1,0 +1,221 @@
+{
+  "verified_utc": "2026-12-06T14:22:16.517851+00:00",
+  "sandbox": "OpenSandbox / gVisor",
+  "model_replies": "local scripted fixture",
+  "external_model_requests": 0,
+  "catalog_context_in_client": 1000000,
+  "images": {
+    "practice": {
+      "image": "localhost/studio-gigachat-708b-agents:pi-1.8.0-opencode-2.4.5-dsh-0.2.2-rc.5",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "parent_id": "cf0da45db1aff2501f6035396f2a923bb9e657b9d9b0b2c767abcbe33f0091d5",
+      "versions": {
+        "pi": "1.8.0",
+        "opencode": "2.4.5",
+        "dsh": "0.2.2-rc.5"
+      },
+      "opencode_sha256": "2447043d446e3de367d76f2b9b46983d317c53ec058e020178b13ec096c02181",
+      "base_commit": null
+    },
+    "swe": {
+      "teng-lin__notebooklm-py-826": {
+        "image": "localhost/studio-gigachat-708b-swe-teng-lin__notebooklm-py-826:pi-1.8.0-opencode-2.4.5-dsh-0.2.2-rc.5",
+        "image_id": "26ebe7a58648a9ab314ece677fdc3dac1f2cc93d1319b889505cb0c0c991826a",
+        "parent_id": "984d532b5aafe3822bb5a2d6ea6936d046cce312941d8fcec4575465530b9d4c",
+        "versions": {
+          "opencode": "2.4.5"
+        },
+        "opencode_sha256": "2447043d446e3de367d76f2b9b46983d317c53ec058e020178b13ec096c02181",
+        "base_commit": "eb7bb45f3071fa9ccc7bdd89d1af92da125382d8"
+      },
+      "langchain-ai__deepagents-3866": {
+        "image": "localhost/studio-gigachat-708b-swe-langchain-ai__deepagents-3866:pi-1.8.0-opencode-2.4.5-dsh-0.2.2-rc.5",
+        "image_id": "92620d05a8c9f230342814784b7031892c89a01a502779a24bd1839a55d47ce8",
+        "parent_id": "afcdb2e74fad4eafece10acbe299e78637dbac1ae7d70d6eba7216e8fe95c2e5",
+        "versions": {
+          "opencode": "2.4.5"
+        },
+        "opencode_sha256": "2447043d446e3de367d76f2b9b46983d317c53ec058e020178b13ec096c02181",
+        "base_commit": "194b638a145d77d9ceed1d9f5ebe36b36fd08c21"
+      },
+      "HKUDS__nanobot-4274": {
+        "image": "localhost/studio-gigachat-708b-swe-hkuds__nanobot-4274:pi-1.8.0-opencode-2.4.5-dsh-0.2.2-rc.5",
+        "image_id": "ea05267fadb832e1298534ddb732e1319c9c0a222b27113e78c83b3c75d7466f",
+        "parent_id": "b8fcf33e8bff0863ef1393ce2506e4ca1c10cac54a51a5b0332822f9a59beda8",
+        "versions": {
+          "opencode": "2.4.5"
+        },
+        "opencode_sha256": "2447043d446e3de367d76f2b9b46983d317c53ec058e020178b13ec096c02181",
+        "base_commit": "7186039be13dba487d24f2a78031bd94701c802f"
+      }
+    },
+    "npm_lock_sha256": "7e831e76c8fc45823cf7c246b1959d97134a6721233728367beedd62e331c3fc"
+  },
+  "checks": [
+    {
+      "agent": "pi",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "shell",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-pi-shell-d5e4a9d46636",
+      "session_sha256": "98450f4cdf8b7caea5cb0651da32ec5f546b366976db289b5d9235413a1ea01a",
+      "working_dir": "/job",
+      "model_fixture_requests": 2
+    },
+    {
+      "agent": "pi",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "mcp",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-pi-mcp-943d939b6f74",
+      "session_sha256": "c9c625b68887792bed0ec02043de7bfd6cf5b47086e10a3a49c5c71e77fd5a5f",
+      "working_dir": "/job",
+      "model_fixture_requests": 2
+    },
+    {
+      "agent": "opencode",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "shell",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-opencode-shell-a33d49604d5b",
+      "session_sha256": "d45aac6c77ec75efe791688f1378ef55f739d479a2bd9eeb55b86f2afe533b3e",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "opencode",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "mcp",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-opencode-mcp-049e427b4db9",
+      "session_sha256": "aff4104a86eb3f9cf75fea78c840fe449bf29e1aa335144b49389051440bd460",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "dsh",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "shell",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-dsh-shell-a78292acc012",
+      "session_sha256": "65073968fb976c9cb56e811c227ea96affbb07b59029219d734acb3df6d5cbec",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "dsh",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "mcp",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-dsh-mcp-ee98412d7347",
+      "session_sha256": "6c4111b345391ea7b9a23b7a29664581db36c5af13f7639e7b092d56e6392f2c",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "pi",
+      "model_id": "deepseek-v4.1-flash",
+      "check": "shell",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-pi-shell-dd5c3697c42e",
+      "session_sha256": "01ebaaacbd534aac3e0dd9dac49f0f80e776e550e562d296a3de2ddd955ff5ac",
+      "working_dir": "/job",
+      "model_fixture_requests": 2
+    },
+    {
+      "agent": "pi",
+      "model_id": "deepseek-v4.1-flash",
+      "check": "mcp",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-pi-mcp-cce759034ef9",
+      "session_sha256": "a407c07305af5e6c87fd3d78fa0c46ee8a9bb51f7a9538520d24e88ff1dfc545",
+      "working_dir": "/job",
+      "model_fixture_requests": 2
+    },
+    {
+      "agent": "opencode",
+      "model_id": "deepseek-v4.1-flash",
+      "check": "shell",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-opencode-shell-38933b33ce2e",
+      "session_sha256": "0a34a0b67af98a8dd0f47b75c1363f1b17af35f884e3de10449ff463fb266398",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "opencode",
+      "model_id": "deepseek-v4.1-flash",
+      "check": "mcp",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-opencode-mcp-acd44611b3a7",
+      "session_sha256": "3c76fea736d38491224cfcb4baa8db6a60215110b110ff93dc2a5a7d16a7b99c",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "dsh",
+      "model_id": "deepseek-v4.1-flash",
+      "check": "shell",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-dsh-shell-9f910f8231b7",
+      "session_sha256": "66ebbc44b032472a3398970e71896e3cebf5596aef6d7511d4feb03cc73be940",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "dsh",
+      "model_id": "deepseek-v4.1-flash",
+      "check": "mcp",
+      "image_id": "d342393d6dd29da425315bd854a15de2c01441cdfb9284aefb216b870f11ba0d",
+      "passed": true,
+      "attempt": "flagship-dsh-mcp-d3f445b3f8f9",
+      "session_sha256": "51b22796b1df9946b36996c37cb435f40ef06eb233095ff57bee030524fd4d87",
+      "working_dir": "/job",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "opencode",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "shell",
+      "image_id": "26ebe7a58648a9ab314ece677fdc3dac1f2cc93d1319b889505cb0c0c991826a",
+      "passed": true,
+      "attempt": "flagship-opencode-shell-a4db35ee735e",
+      "session_sha256": "a1fae4eede4feda1a8ed313b667643eb199a3b5d7762d33bc20a480a31bce427",
+      "working_dir": "/notebooklm-py",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "opencode",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "shell",
+      "image_id": "92620d05a8c9f230342814784b7031892c89a01a502779a24bd1839a55d47ce8",
+      "passed": true,
+      "attempt": "flagship-opencode-shell-12391dd0a2f6",
+      "session_sha256": "1e5cb56c501a99fa7b52593984469bc0c65451c6be2670738b4e3b9b79782df3",
+      "working_dir": "/deepagents",
+      "model_fixture_requests": 3
+    },
+    {
+      "agent": "opencode",
+      "model_id": "GigaChat/GigaChat-4-708B-A41",
+      "check": "shell",
+      "image_id": "ea05267fadb832e1298534ddb732e1319c9c0a222b27113e78c83b3c75d7466f",
+      "passed": true,
+      "attempt": "flagship-opencode-shell-85ed64d62ab5",
+      "session_sha256": "1c211c1c3ed5448e93769e58e4ba6c60b9ab47041ce087c93f96474aa0de9a4f",
+      "working_dir": "/nanobot",
+      "model_fixture_requests": 3
+    }
+  ]
+}

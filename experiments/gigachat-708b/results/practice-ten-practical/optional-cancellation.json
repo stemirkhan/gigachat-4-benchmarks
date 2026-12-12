@@ -1,0 +1,10 @@
+{
+  "time": 1796754986.9089725,
+  "status": "cancelled_by_user",
+  "recorded_episodes": 6,
+  "completed_episodes": 2,
+  "checkpointed_episodes": 4,
+  "verified_archives": 6,
+  "original_practical_conditions": 300,
+  "swe_deferred": true
+}

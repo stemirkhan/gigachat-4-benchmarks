@@ -1,0 +1,10 @@
+.work/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+api.key
+stand.env
+*.sqlite
+*.sqlite3

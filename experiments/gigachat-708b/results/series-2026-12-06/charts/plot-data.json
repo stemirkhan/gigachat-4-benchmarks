@@ -1,0 +1,1195 @@
+{
+  "sources_sha256": {
+    "measurements.csv": "424762c9b419438ebd06b681e44ac99f1f0123449450734d10a497b0a2cd2b48",
+    "summary.json": "66f29befcf6f450e1ca4a8b73b26cfb47687b9946f0ee5d9c8961726eee08d4d"
+  },
+  "conditions": {
+    "final": 64,
+    "practice": 60,
+    "swe": 4
+  },
+  "cases": {
+    "case-01": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 6,
+        "passed": 5,
+        "input": {
+          "median": 401403.5,
+          "measured": 6
+        },
+        "output": {
+          "median": 16859.0,
+          "measured": 6
+        },
+        "seconds": 173.6265,
+        "requests": 17.5
+      },
+      "deepseek-v4.1-flash": {
+        "n": 6,
+        "passed": 6,
+        "input": {
+          "median": 743261.0,
+          "measured": 6
+        },
+        "output": {
+          "median": 16207.0,
+          "measured": 6
+        },
+        "seconds": 279.528,
+        "requests": 22.5
+      }
+    },
+    "case-02": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 6,
+        "passed": 5,
+        "input": {
+          "median": 387128.5,
+          "measured": 6
+        },
+        "output": {
+          "median": 16331.5,
+          "measured": 6
+        },
+        "seconds": 154.78949999999998,
+        "requests": 18.0
+      },
+      "deepseek-v4.1-flash": {
+        "n": 6,
+        "passed": 6,
+        "input": {
+          "median": 3622362.0,
+          "measured": 6
+        },
+        "output": {
+          "median": 56802.5,
+          "measured": 6
+        },
+        "seconds": 821.2165,
+        "requests": 45.0
+      }
+    },
+    "case-03": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 6,
+        "passed": 3,
+        "input": {
+          "median": 400476.5,
+          "measured": 6
+        },
+        "output": {
+          "median": 16238.5,
+          "measured": 6
+        },
+        "seconds": 200.6935,
+        "requests": 18.5
+      },
+      "deepseek-v4.1-flash": {
+        "n": 6,
+        "passed": 3,
+        "input": {
+          "median": 1115798.0,
+          "measured": 6
+        },
+        "output": {
+          "median": 23801.5,
+          "measured": 6
+        },
+        "seconds": 342.365,
+        "requests": 29.0
+      }
+    },
+    "ticket_history": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 6,
+        "passed": 5,
+        "input": {
+          "median": 927072.5,
+          "measured": 6
+        },
+        "output": {
+          "median": 25490.5,
+          "measured": 6
+        },
+        "seconds": 473.116,
+        "requests": 35.0
+      },
+      "deepseek-v4.1-flash": {
+        "n": 6,
+        "passed": 6,
+        "input": {
+          "median": 671666.0,
+          "measured": 6
+        },
+        "output": {
+          "median": 22496.5,
+          "measured": 6
+        },
+        "seconds": 325.72249999999997,
+        "requests": 23.0
+      }
+    },
+    "frontend": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 6,
+        "passed": 4,
+        "input": {
+          "median": 836328.5,
+          "measured": 6
+        },
+        "output": {
+          "median": 23046.0,
+          "measured": 6
+        },
+        "seconds": 451.59749999999997,
+        "requests": 36.5
+      },
+      "deepseek-v4.1-flash": {
+        "n": 6,
+        "passed": 6,
+        "input": {
+          "median": 1781326.0,
+          "measured": 6
+        },
+        "output": {
+          "median": 54742.0,
+          "measured": 6
+        },
+        "seconds": 568.4300000000001,
+        "requests": 36.5
+      }
+    },
+    "swe": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 2,
+        "passed": 1,
+        "input": {
+          "median": 1433318.5,
+          "measured": 2
+        },
+        "output": {
+          "median": 17061.5,
+          "measured": 2
+        },
+        "seconds": 400.463,
+        "requests": 34.0
+      },
+      "deepseek-v4.1-flash": {
+        "n": 2,
+        "passed": 1,
+        "input": {
+          "median": 1888231.0,
+          "measured": 2
+        },
+        "output": {
+          "median": 21635.5,
+          "measured": 2
+        },
+        "seconds": 421.211,
+        "requests": 33.0
+      }
+    }
+  },
+  "shells": {
+    "pi": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 10,
+        "passed": 7,
+        "input": {
+          "median": 532563.0,
+          "measured": 10
+        },
+        "output": {
+          "median": 20563.5,
+          "measured": 10
+        },
+        "seconds": 308.359,
+        "requests": 23.0,
+        "cells": {
+          "case-01": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 437907.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 18520.5,
+              "measured": 2
+            },
+            "seconds": 267.02250000000004,
+            "requests": 20.0
+          },
+          "case-02": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 361772.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 18964.5,
+              "measured": 2
+            },
+            "seconds": 258.3025,
+            "requests": 17.5
+          },
+          "case-03": {
+            "n": 2,
+            "passed": 1,
+            "input": {
+              "median": 561912.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 20483.5,
+              "measured": 2
+            },
+            "seconds": 262.6945,
+            "requests": 20.5
+          },
+          "ticket_history": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 1064344.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 34241.5,
+              "measured": 2
+            },
+            "seconds": 492.6445,
+            "requests": 30.5
+          },
+          "frontend": {
+            "n": 2,
+            "passed": 0,
+            "input": {
+              "median": 819060.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 31569.0,
+              "measured": 2
+            },
+            "seconds": 618.265,
+            "requests": 33.5
+          }
+        },
+        "runs": [
+          {
+            "id": "2360243a04ef",
+            "case": "case-01",
+            "repeat": 1,
+            "seconds": 271.023,
+            "requests": 22
+          },
+          {
+            "id": "6eae206c9346",
+            "case": "case-01",
+            "repeat": 2,
+            "seconds": 263.022,
+            "requests": 18
+          },
+          {
+            "id": "2539a608cf0b",
+            "case": "case-02",
+            "repeat": 1,
+            "seconds": 281.96,
+            "requests": 19
+          },
+          {
+            "id": "421fe59af9eb",
+            "case": "case-02",
+            "repeat": 2,
+            "seconds": 234.645,
+            "requests": 16
+          },
+          {
+            "id": "f1d6177e1ccf",
+            "case": "case-03",
+            "repeat": 1,
+            "seconds": 334.758,
+            "requests": 24
+          },
+          {
+            "id": "d497bd9ebb56",
+            "case": "case-03",
+            "repeat": 2,
+            "seconds": 190.631,
+            "requests": 17
+          },
+          {
+            "id": "f200d7fccae0",
+            "case": "ticket_history",
+            "repeat": 1,
+            "seconds": 623.792,
+            "requests": 31
+          },
+          {
+            "id": "627da8db8b4f",
+            "case": "ticket_history",
+            "repeat": 2,
+            "seconds": 361.497,
+            "requests": 30
+          },
+          {
+            "id": "04aa70417e5b",
+            "case": "frontend",
+            "repeat": 1,
+            "seconds": 439.719,
+            "requests": 33
+          },
+          {
+            "id": "b6667f0c90e1",
+            "case": "frontend",
+            "repeat": 2,
+            "seconds": 796.811,
+            "requests": 34
+          }
+        ]
+      },
+      "deepseek-v4.1-flash": {
+        "n": 10,
+        "passed": 10,
+        "input": {
+          "median": 573368.5,
+          "measured": 10
+        },
+        "output": {
+          "median": 17400.5,
+          "measured": 10
+        },
+        "seconds": 269.12,
+        "requests": 23.0,
+        "cells": {
+          "case-01": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 408540.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 11204.5,
+              "measured": 2
+            },
+            "seconds": 201.437,
+            "requests": 18.5
+          },
+          "case-02": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 3136024.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 45247.5,
+              "measured": 2
+            },
+            "seconds": 745.3425,
+            "requests": 44.5
+          },
+          "case-03": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 598081.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 16046.5,
+              "measured": 2
+            },
+            "seconds": 269.12,
+            "requests": 25.0
+          },
+          "ticket_history": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 315610.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 16405.0,
+              "measured": 2
+            },
+            "seconds": 219.08499999999998,
+            "requests": 14.0
+          },
+          "frontend": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 1446351.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 53340.0,
+              "measured": 2
+            },
+            "seconds": 490.9105,
+            "requests": 33.5
+          }
+        },
+        "runs": [
+          {
+            "id": "d731bc162fc4",
+            "case": "case-01",
+            "repeat": 1,
+            "seconds": 226.733,
+            "requests": 21
+          },
+          {
+            "id": "5e041c85a976",
+            "case": "case-01",
+            "repeat": 2,
+            "seconds": 176.141,
+            "requests": 16
+          },
+          {
+            "id": "87cbeee06c57",
+            "case": "case-02",
+            "repeat": 1,
+            "seconds": 1187.696,
+            "requests": 65
+          },
+          {
+            "id": "09aa153672d4",
+            "case": "case-02",
+            "repeat": 2,
+            "seconds": 302.989,
+            "requests": 24
+          },
+          {
+            "id": "f5d5c36b8b8a",
+            "case": "case-03",
+            "repeat": 1,
+            "seconds": 279.029,
+            "requests": 22
+          },
+          {
+            "id": "d3c65ec59acc",
+            "case": "case-03",
+            "repeat": 2,
+            "seconds": 259.211,
+            "requests": 28
+          },
+          {
+            "id": "5850a2f8240a",
+            "case": "ticket_history",
+            "repeat": 1,
+            "seconds": 235.28,
+            "requests": 14
+          },
+          {
+            "id": "d98e27b3b0f3",
+            "case": "ticket_history",
+            "repeat": 2,
+            "seconds": 202.89,
+            "requests": 14
+          },
+          {
+            "id": "39427addce3d",
+            "case": "frontend",
+            "repeat": 1,
+            "seconds": 487.576,
+            "requests": 30
+          },
+          {
+            "id": "843f9ef41486",
+            "case": "frontend",
+            "repeat": 2,
+            "seconds": 494.245,
+            "requests": 37
+          }
+        ]
+      }
+    },
+    "opencode": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 10,
+        "passed": 7,
+        "input": {
+          "median": 578183.5,
+          "measured": 10
+        },
+        "output": {
+          "median": 14769.0,
+          "measured": 10
+        },
+        "seconds": 237.591,
+        "requests": 33.0,
+        "cells": {
+          "case-01": {
+            "n": 2,
+            "passed": 1,
+            "input": {
+              "median": 626925.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 15979.0,
+              "measured": 2
+            },
+            "seconds": 156.6235,
+            "requests": 27.5
+          },
+          "case-02": {
+            "n": 2,
+            "passed": 1,
+            "input": {
+              "median": 455420.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 10580.0,
+              "measured": 2
+            },
+            "seconds": 138.529,
+            "requests": 27.0
+          },
+          "case-03": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 502676.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 14769.0,
+              "measured": 2
+            },
+            "seconds": 291.9735,
+            "requests": 21.0
+          },
+          "ticket_history": {
+            "n": 2,
+            "passed": 1,
+            "input": {
+              "median": 927072.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 20559.0,
+              "measured": 2
+            },
+            "seconds": 301.095,
+            "requests": 37.0
+          },
+          "frontend": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 735628.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 21581.0,
+              "measured": 2
+            },
+            "seconds": 552.3815,
+            "requests": 41.5
+          }
+        },
+        "runs": [
+          {
+            "id": "edfe3a6e9800",
+            "case": "case-01",
+            "repeat": 1,
+            "seconds": 186.434,
+            "requests": 38
+          },
+          {
+            "id": "c5eeb4162cd9",
+            "case": "case-01",
+            "repeat": 2,
+            "seconds": 126.813,
+            "requests": 17
+          },
+          {
+            "id": "af62fb3b2aee",
+            "case": "case-02",
+            "repeat": 1,
+            "seconds": 128.503,
+            "requests": 30
+          },
+          {
+            "id": "93f9e7362293",
+            "case": "case-02",
+            "repeat": 2,
+            "seconds": 148.555,
+            "requests": 24
+          },
+          {
+            "id": "a330a36de33b",
+            "case": "case-03",
+            "repeat": 1,
+            "seconds": 127.707,
+            "requests": 22
+          },
+          {
+            "id": "4f969f3f79a3",
+            "case": "case-03",
+            "repeat": 2,
+            "seconds": 456.24,
+            "requests": 20
+          },
+          {
+            "id": "55646a598c06",
+            "case": "ticket_history",
+            "repeat": 1,
+            "seconds": 313.442,
+            "requests": 38
+          },
+          {
+            "id": "92d3bd619ed0",
+            "case": "ticket_history",
+            "repeat": 2,
+            "seconds": 288.748,
+            "requests": 36
+          },
+          {
+            "id": "41e89410870e",
+            "case": "frontend",
+            "repeat": 1,
+            "seconds": 665.596,
+            "requests": 38
+          },
+          {
+            "id": "2219e16c71e8",
+            "case": "frontend",
+            "repeat": 2,
+            "seconds": 439.167,
+            "requests": 45
+          }
+        ]
+      },
+      "deepseek-v4.1-flash": {
+        "n": 10,
+        "passed": 8,
+        "input": {
+          "median": 983132.0,
+          "measured": 10
+        },
+        "output": {
+          "median": 25886.5,
+          "measured": 10
+        },
+        "seconds": 428.903,
+        "requests": 29.0,
+        "cells": {
+          "case-01": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 775655.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 17858.5,
+              "measured": 2
+            },
+            "seconds": 333.887,
+            "requests": 27.0
+          },
+          "case-02": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 3764213.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 41771.0,
+              "measured": 2
+            },
+            "seconds": 762.8050000000001,
+            "requests": 47.0
+          },
+          "case-03": {
+            "n": 2,
+            "passed": 0,
+            "input": {
+              "median": 1080999.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 23370.0,
+              "measured": 2
+            },
+            "seconds": 337.576,
+            "requests": 28.0
+          },
+          "ticket_history": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 837451.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 22496.5,
+              "measured": 2
+            },
+            "seconds": 364.40049999999997,
+            "requests": 29.0
+          },
+          "frontend": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 1619893.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 54442.5,
+              "measured": 2
+            },
+            "seconds": 568.4300000000001,
+            "requests": 36.0
+          }
+        },
+        "runs": [
+          {
+            "id": "5613e5412fec",
+            "case": "case-01",
+            "repeat": 1,
+            "seconds": 310.074,
+            "requests": 26
+          },
+          {
+            "id": "f1c3da6f152e",
+            "case": "case-01",
+            "repeat": 2,
+            "seconds": 357.7,
+            "requests": 28
+          },
+          {
+            "id": "fe19a9fcfd64",
+            "case": "case-02",
+            "repeat": 1,
+            "seconds": 452.105,
+            "requests": 25
+          },
+          {
+            "id": "c199ffeb09a7",
+            "case": "case-02",
+            "repeat": 2,
+            "seconds": 1073.505,
+            "requests": 69
+          },
+          {
+            "id": "b7588430920a",
+            "case": "case-03",
+            "repeat": 1,
+            "seconds": 405.701,
+            "requests": 26
+          },
+          {
+            "id": "e46362b22f34",
+            "case": "case-03",
+            "repeat": 2,
+            "seconds": 269.451,
+            "requests": 30
+          },
+          {
+            "id": "0c3c7f9ada22",
+            "case": "ticket_history",
+            "repeat": 1,
+            "seconds": 458.009,
+            "requests": 35
+          },
+          {
+            "id": "5fc2f1d21555",
+            "case": "ticket_history",
+            "repeat": 2,
+            "seconds": 270.792,
+            "requests": 23
+          },
+          {
+            "id": "af830cc451f1",
+            "case": "frontend",
+            "repeat": 1,
+            "seconds": 641.479,
+            "requests": 42
+          },
+          {
+            "id": "b11da679123d",
+            "case": "frontend",
+            "repeat": 2,
+            "seconds": 495.381,
+            "requests": 30
+          }
+        ]
+      }
+    },
+    "dsh": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "n": 10,
+        "passed": 8,
+        "input": {
+          "median": 384798.0,
+          "measured": 10
+        },
+        "output": {
+          "median": 17087.0,
+          "measured": 10
+        },
+        "seconds": 200.6935,
+        "requests": 17.0,
+        "cells": {
+          "case-01": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 316731.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 14951.0,
+              "measured": 2
+            },
+            "seconds": 153.351,
+            "requests": 14.5
+          },
+          "case-02": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 299132.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 17087.0,
+              "measured": 2
+            },
+            "seconds": 154.78949999999998,
+            "requests": 15.5
+          },
+          "case-03": {
+            "n": 2,
+            "passed": 0,
+            "input": {
+              "median": 316662.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 19067.5,
+              "measured": 2
+            },
+            "seconds": 200.6935,
+            "requests": 15.0
+          },
+          "ticket_history": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 1165725.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 22809.0,
+              "measured": 2
+            },
+            "seconds": 875.4565,
+            "requests": 43.0
+          },
+          "frontend": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 884071.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 23046.0,
+              "measured": 2
+            },
+            "seconds": 394.301,
+            "requests": 37.0
+          }
+        },
+        "runs": [
+          {
+            "id": "ab388db95b5b",
+            "case": "case-01",
+            "repeat": 1,
+            "seconds": 160.819,
+            "requests": 12
+          },
+          {
+            "id": "f380f93732f6",
+            "case": "case-01",
+            "repeat": 2,
+            "seconds": 145.883,
+            "requests": 17
+          },
+          {
+            "id": "82bf24666bb9",
+            "case": "case-02",
+            "repeat": 1,
+            "seconds": 151.593,
+            "requests": 14
+          },
+          {
+            "id": "4ee40a00e975",
+            "case": "case-02",
+            "repeat": 2,
+            "seconds": 157.986,
+            "requests": 17
+          },
+          {
+            "id": "d537a64599a6",
+            "case": "case-03",
+            "repeat": 1,
+            "seconds": 200.756,
+            "requests": 14
+          },
+          {
+            "id": "335f7431f9cc",
+            "case": "case-03",
+            "repeat": 2,
+            "seconds": 200.631,
+            "requests": 16
+          },
+          {
+            "id": "a1fdbe701a3b",
+            "case": "ticket_history",
+            "repeat": 1,
+            "seconds": 584.735,
+            "requests": 52
+          },
+          {
+            "id": "114fe8503dad",
+            "case": "ticket_history",
+            "repeat": 2,
+            "seconds": 1166.178,
+            "requests": 34
+          },
+          {
+            "id": "eed86168895f",
+            "case": "frontend",
+            "repeat": 1,
+            "seconds": 325.126,
+            "requests": 35
+          },
+          {
+            "id": "b335f81c390d",
+            "case": "frontend",
+            "repeat": 2,
+            "seconds": 463.476,
+            "requests": 39
+          }
+        ]
+      },
+      "deepseek-v4.1-flash": {
+        "n": 10,
+        "passed": 9,
+        "input": {
+          "median": 2063823.0,
+          "measured": 10
+        },
+        "output": {
+          "median": 46518.0,
+          "measured": 10
+        },
+        "seconds": 527.3430000000001,
+        "requests": 35.0,
+        "cells": {
+          "case-01": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 873274.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 23110.5,
+              "measured": 2
+            },
+            "seconds": 330.799,
+            "requests": 22.5
+          },
+          "case-02": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 3622362.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 56992.5,
+              "measured": 2
+            },
+            "seconds": 821.2165,
+            "requests": 45.0
+          },
+          "case-03": {
+            "n": 2,
+            "passed": 1,
+            "input": {
+              "median": 2063823.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 46518.0,
+              "measured": 2
+            },
+            "seconds": 527.3430000000001,
+            "requests": 36.5
+          },
+          "ticket_history": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 724614.0,
+              "measured": 2
+            },
+            "output": {
+              "median": 26957.0,
+              "measured": 2
+            },
+            "seconds": 383.34749999999997,
+            "requests": 23.5
+          },
+          "frontend": {
+            "n": 2,
+            "passed": 2,
+            "input": {
+              "median": 2973923.5,
+              "measured": 2
+            },
+            "output": {
+              "median": 72807.0,
+              "measured": 2
+            },
+            "seconds": 839.454,
+            "requests": 43.0
+          }
+        },
+        "runs": [
+          {
+            "id": "7de0fa3c09cd",
+            "case": "case-01",
+            "repeat": 1,
+            "seconds": 248.982,
+            "requests": 22
+          },
+          {
+            "id": "3bc810b571c7",
+            "case": "case-01",
+            "repeat": 2,
+            "seconds": 412.616,
+            "requests": 23
+          },
+          {
+            "id": "a1ab76f3e0d7",
+            "case": "case-02",
+            "repeat": 1,
+            "seconds": 806.553,
+            "requests": 42
+          },
+          {
+            "id": "b17b6911a9f6",
+            "case": "case-02",
+            "repeat": 2,
+            "seconds": 835.88,
+            "requests": 48
+          },
+          {
+            "id": "8906de67ec61",
+            "case": "case-03",
+            "repeat": 1,
+            "seconds": 432.928,
+            "requests": 34
+          },
+          {
+            "id": "bc1f02700116",
+            "case": "case-03",
+            "repeat": 2,
+            "seconds": 621.758,
+            "requests": 39
+          },
+          {
+            "id": "1a8f575cab6c",
+            "case": "ticket_history",
+            "repeat": 1,
+            "seconds": 386.042,
+            "requests": 24
+          },
+          {
+            "id": "4724a1dbbc23",
+            "case": "ticket_history",
+            "repeat": 2,
+            "seconds": 380.653,
+            "requests": 23
+          },
+          {
+            "id": "7dd3ec0e8655",
+            "case": "frontend",
+            "repeat": 1,
+            "seconds": 787.377,
+            "requests": 36
+          },
+          {
+            "id": "e9fc9ecc7218",
+            "case": "frontend",
+            "repeat": 2,
+            "seconds": 891.531,
+            "requests": 50
+          }
+        ]
+      }
+    }
+  },
+  "bi": {
+    "GigaChat/GigaChat-4-708B-A41": {
+      "n": 18,
+      "numbers": 17,
+      "csv": 14,
+      "memo": 16,
+      "both": 13
+    },
+    "deepseek-v4.1-flash": {
+      "n": 18,
+      "numbers": 18,
+      "csv": 15,
+      "memo": 18,
+      "both": 15
+    }
+  },
+  "resources": {
+    "comparison": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "seconds": 11037.172,
+        "requests": 870
+      },
+      "deepseek-v4.1-flash": {
+        "seconds": 15232.729,
+        "requests": 1012
+      }
+    },
+    "technical": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "seconds": 14501.426,
+        "requests": 1008
+      },
+      "deepseek-v4.1-flash": {
+        "seconds": 1627.6760000000002,
+        "requests": 120
+      }
+    }
+  },
+  "cache_breakdown_omitted": {
+    "GigaChat/GigaChat-4-708B-A41": 61,
+    "deepseek-v4.1-flash": 0
+  },
+  "included_requests": {
+    "GigaChat/GigaChat-4-708B-A41": 870,
+    "deepseek-v4.1-flash": 1012
+  }
+}

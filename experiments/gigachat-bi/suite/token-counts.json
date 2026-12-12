@@ -1,0 +1,106 @@
+{
+  "method": "tokenizers.Tokenizer.from_file; encode(prompt, add_special_tokens=False)",
+  "tokenizers_version": "0.23.3",
+  "context_tokens": 262144,
+  "preferred_input_ceiling": 240000,
+  "models": {
+    "gigachat": {
+      "tokenizer": {
+        "repo": "ai-sage/GigaChat4-37B-A4B-bf16",
+        "revision": "c1b1643522fef79af1ed818105e4243909708d0c",
+        "revision_source": "Resolved upstream SHA on 2026-11-29; GGUF repository has no .src_sha"
+      },
+      "files": {
+        "tokenizer.json": {
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B-bf16/resolve/c1b1643522fef79af1ed818105e4243909708d0c/tokenizer.json",
+          "bytes": 10681085,
+          "sha256": "359786e8a6ef4574d560d34c870ebb129120a0353b4ddd3960c36a50808d72f3"
+        },
+        "tokenizer_config.json": {
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B-bf16/resolve/c1b1643522fef79af1ed818105e4243909708d0c/tokenizer_config.json",
+          "bytes": 281,
+          "sha256": "e7c784db68ecb8b8ac90e0a0f9e8bdd4bfe1d033fb4fec59aeec4968cc88b41c"
+        }
+      },
+      "counts": [
+        {
+          "case_id": "setup-01",
+          "prompt_sha256": "025b13c8100f6e006d43230e080109b587a9649df8d6d10077ee0059f25fe5c6",
+          "tokens_without_chat_template": 5360,
+          "free_context_before_template": 256784,
+          "below_preferred_input_ceiling": true
+        },
+        {
+          "case_id": "case-01",
+          "prompt_sha256": "ec7f97c8cce4b467ae12c34348ca8b6785f52fe203c10a839c629c7b5f176a48",
+          "tokens_without_chat_template": 223685,
+          "free_context_before_template": 38459,
+          "below_preferred_input_ceiling": true
+        },
+        {
+          "case_id": "case-02",
+          "prompt_sha256": "aaf818e6f7587d27224c4663f6eedd431a63654789abd4010d484bcaceb8b90e",
+          "tokens_without_chat_template": 233801,
+          "free_context_before_template": 28343,
+          "below_preferred_input_ceiling": true
+        },
+        {
+          "case_id": "case-03",
+          "prompt_sha256": "6de2b79837cceda9c2e8d7904e5ad9d273c8bb83a215cbb43c964208a4000833",
+          "tokens_without_chat_template": 210578,
+          "free_context_before_template": 51566,
+          "below_preferred_input_ceiling": true
+        }
+      ]
+    },
+    "qwen": {
+      "tokenizer": {
+        "repo": "Qwen/Qwen3.6-35B-A3B",
+        "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+        "revision_source": "PRIMARY in ggml-org GGUF .src_sha at pinned revision 52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a"
+      },
+      "files": {
+        "tokenizer.json": {
+          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/resolve/345d467b117d1fd5eda9b879a5988de9ae5f47a7/tokenizer.json",
+          "bytes": 12807982,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+        },
+        "tokenizer_config.json": {
+          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/resolve/345d467b117d1fd5eda9b879a5988de9ae5f47a7/tokenizer_config.json",
+          "bytes": 9983,
+          "sha256": "a39230de929388c748904265340616449f3bdeeb324d99385c6243d0577f98ed"
+        }
+      },
+      "counts": [
+        {
+          "case_id": "setup-01",
+          "prompt_sha256": "025b13c8100f6e006d43230e080109b587a9649df8d6d10077ee0059f25fe5c6",
+          "tokens_without_chat_template": 5386,
+          "free_context_before_template": 256758,
+          "below_preferred_input_ceiling": true
+        },
+        {
+          "case_id": "case-01",
+          "prompt_sha256": "ec7f97c8cce4b467ae12c34348ca8b6785f52fe203c10a839c629c7b5f176a48",
+          "tokens_without_chat_template": 223712,
+          "free_context_before_template": 38432,
+          "below_preferred_input_ceiling": true
+        },
+        {
+          "case_id": "case-02",
+          "prompt_sha256": "aaf818e6f7587d27224c4663f6eedd431a63654789abd4010d484bcaceb8b90e",
+          "tokens_without_chat_template": 233828,
+          "free_context_before_template": 28316,
+          "below_preferred_input_ceiling": true
+        },
+        {
+          "case_id": "case-03",
+          "prompt_sha256": "6de2b79837cceda9c2e8d7904e5ad9d273c8bb83a215cbb43c964208a4000833",
+          "tokens_without_chat_template": 210605,
+          "free_context_before_template": 51539,
+          "below_preferred_input_ceiling": true
+        }
+      ]
+    }
+  }
+}

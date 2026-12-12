@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "sources_sha256": {
+    "measurements.csv": "76570e16ef857cc8eb95bd7d895dd484f12c09064a2844dc1161fa6f51e29236",
+    "summary.json": "e2f31d7a63681465f9faa284176f55e4d084b09617e0449d88786f4d405f2c03"
+  },
+  "report_provenance": {
+    "baseline_csv_sha256": "424762c9b419438ebd06b681e44ac99f1f0123449450734d10a497b0a2cd2b48",
+    "baseline_ledger_sha256": "ccc680073c60fda8193d662bc98a304ebf42a7e19ff866714b377827e94e371f",
+    "baseline_audit_sha256": "58a06176d336d46676eb8689eb0a7205230fcc77ab8868665afe39d0bb57da9c",
+    "baseline_manifest_sha256": "15eb89cdb4500090a3b4f13da00f36937b79fd58230e4986f1f7b87962624d8e",
+    "ledger_sha256": "7e5582167e346077d8a3b6b19a037d905ee3eb04d3f9a980e8d64efbc12b2e2c",
+    "plan_sha256": "de27aa27eec6a75f70fabb51f68fb627c0b493cf283f98be42dddcfcdbbe99fc",
+    "measurements_sha256": "76570e16ef857cc8eb95bd7d895dd484f12c09064a2844dc1161fa6f51e29236",
+    "episodes_sha256": "dbc19bf34a4ae92ac689a370d18ddcd9f197405a6b18fd424e3bd3da121db65a"
+  },
+  "quality": {
+    "case-01": {
+      "pi": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 10,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 9,
+          "n": 10
+        }
+      },
+      "opencode": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 4,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "dsh": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 9,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      }
+    },
+    "case-02": {
+      "pi": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 8,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "opencode": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 8,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "dsh": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 10,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      }
+    },
+    "case-03": {
+      "pi": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 3,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 6,
+          "n": 10
+        }
+      },
+      "opencode": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 7,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 4,
+          "n": 10
+        }
+      },
+      "dsh": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 3,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 1,
+          "n": 10
+        }
+      }
+    },
+    "ticket_history": {
+      "pi": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 9,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "opencode": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 7,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "dsh": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 7,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      }
+    },
+    "frontend": {
+      "pi": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 7,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "opencode": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 9,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      },
+      "dsh": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "passed": 8,
+          "n": 10
+        },
+        "deepseek-v4.1-flash": {
+          "passed": 10,
+          "n": 10
+        }
+      }
+    }
+  },
+  "tokens": {
+    "case-01": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 464732.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 16492.5
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 577781.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 15674.5
+        }
+      }
+    },
+    "case-02": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 29,
+          "median": 407214
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 29,
+          "median": 16110
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 2618744.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 44583.5
+        }
+      }
+    },
+    "case-03": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 29,
+          "median": 481308
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 29,
+          "median": 17576
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 1584308.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 31042.5
+        }
+      }
+    },
+    "ticket_history": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 912903.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 20403.5
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 703136.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 20198.5
+        }
+      }
+    },
+    "frontend": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 746351.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 23646.5
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "input_tokens_total": {
+          "n": 30,
+          "measured": 30,
+          "median": 1833829.0
+        },
+        "output_tokens_recorded": {
+          "n": 30,
+          "measured": 30,
+          "median": 59679.5
+        }
+      }
+    }
+  },
+  "work": {
+    "pi": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "duration_s": {
+          "n": 50,
+          "measured": 50,
+          "median": 420.82349999999997,
+          "q1": 317.58225000000004,
+          "q3": 799.4802500000001
+        },
+        "model_requests": {
+          "n": 50,
+          "measured": 50,
+          "median": 21.0,
+          "q1": 18.25,
+          "q3": 26.75
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "duration_s": {
+          "n": 50,
+          "measured": 50,
+          "median": 305.879,
+          "q1": 226.20799999999997,
+          "q3": 463.14099999999996
+        },
+        "model_requests": {
+          "n": 50,
+          "measured": 50,
+          "median": 22.5,
+          "q1": 17.25,
+          "q3": 32.75
+        }
+      }
+    },
+    "opencode": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "duration_s": {
+          "n": 50,
+          "measured": 50,
+          "median": 502.097,
+          "q1": 378.48975,
+          "q3": 800.333
+        },
+        "model_requests": {
+          "n": 50,
+          "measured": 50,
+          "median": 30.0,
+          "q1": 24.25,
+          "q3": 38.0
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "duration_s": {
+          "n": 50,
+          "measured": 50,
+          "median": 447.48,
+          "q1": 313.145,
+          "q3": 630.3397500000001
+        },
+        "model_requests": {
+          "n": 50,
+          "measured": 50,
+          "median": 31.5,
+          "q1": 26.0,
+          "q3": 40.5
+        }
+      }
+    },
+    "dsh": {
+      "GigaChat/GigaChat-4-708B-A41": {
+        "duration_s": {
+          "n": 50,
+          "measured": 50,
+          "median": 474.1245,
+          "q1": 313.834,
+          "q3": 732.067
+        },
+        "model_requests": {
+          "n": 50,
+          "measured": 50,
+          "median": 18.5,
+          "q1": 15.0,
+          "q3": 35.0
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "duration_s": {
+          "n": 50,
+          "measured": 50,
+          "median": 528.7705,
+          "q1": 369.75025,
+          "q3": 782.6222499999999
+        },
+        "model_requests": {
+          "n": 50,
+          "measured": 50,
+          "median": 33.5,
+          "q1": 23.0,
+          "q3": 48.0
+        }
+      }
+    }
+  },
+  "swe": null,
+  "assisted": [
+    {
+      "model": "GigaChat/GigaChat-4-708B-A41",
+      "case_id": "ticket_history",
+      "agent": "pi",
+      "repeat": 9,
+      "outcome": "failed",
+      "functional_outcome": "passed",
+      "autonomous_completion": false,
+      "duration_s": 1032.381,
+      "model_requests": 22,
+      "input_tokens_total": 336782,
+      "output_tokens_recorded": 13159
+    }
+  ],
+  "timing_modes": {
+    "sequential": 12,
+    "solo_parallel_batch": 4,
+    "paired": 284
+  },
+  "units": {
+    "quality": "accepted attempts",
+    "input_tokens_total": "tokens incl. cache",
+    "output_tokens_recorded": "tokens",
+    "duration_s": "seconds",
+    "model_requests": "requests"
+  },
+  "aggregation": {
+    "quality": "passed of 10 per task/model/harness",
+    "tokens": "median over complete API counters, 30 conditions per task/model",
+    "work": "median and inclusive Q1/Q3 over 50 conditions per model/harness",
+    "swe": "passed of nine per task/model, all 36 independently evaluated",
+    "exclude": "technical episodes and optional rounds"
+  }
+}
