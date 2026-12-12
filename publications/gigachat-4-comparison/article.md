@@ -1,4 +1,4 @@
-# GigaChat 4 708B против DeepSeek V4.1 Flash. 240 прогонов в трёх агентских оболочках
+# GigaChat 4 708B против DeepSeek V4.1 Flash: 240 прогонов в Pi, OpenCode и DeepSeek Harness
 
 26 ноября 2026 года Сбер представил GigaChat 4. В числе возможностей нового флагмана разработчики выделили работу с кодом, инструментами и длинными агентскими сессиями. По их оценке, модель на 708 млрд параметров сопоставима с GLM 5.3, DeepSeek V4.1 Flash 1017 и Mistral Large 4. [Статья команды GigaChat на Хабре](https://habr.com/ru/companies/sberbank/articles/1112118/).
 
