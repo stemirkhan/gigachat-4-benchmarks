@@ -588,52 +588,44 @@
         "pi": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "opencode": {
           "n": 10,
           "table_status": 6,
-          "memo_review": 4,
-          "outcome": 4
+          "memo_review": 4
         },
         "dsh": {
           "n": 10,
           "table_status": 9,
-          "memo_review": 10,
-          "outcome": 9
+          "memo_review": 10
         },
         "all": {
           "n": 30,
           "table_status": 25,
-          "memo_review": 24,
-          "outcome": 23
+          "memo_review": 24
         }
       },
       "deepseek-v4.1-flash": {
         "pi": {
           "n": 10,
           "table_status": 9,
-          "memo_review": 10,
-          "outcome": 9
+          "memo_review": 10
         },
         "opencode": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "dsh": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "all": {
           "n": 30,
           "table_status": 29,
-          "memo_review": 30,
-          "outcome": 29
+          "memo_review": 30
         }
       }
     },
@@ -642,52 +634,44 @@
         "pi": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 8,
-          "outcome": 8
+          "memo_review": 8
         },
         "opencode": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 8,
-          "outcome": 8
+          "memo_review": 8
         },
         "dsh": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "all": {
           "n": 30,
           "table_status": 30,
-          "memo_review": 26,
-          "outcome": 26
+          "memo_review": 26
         }
       },
       "deepseek-v4.1-flash": {
         "pi": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "opencode": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "dsh": {
           "n": 10,
           "table_status": 10,
-          "memo_review": 10,
-          "outcome": 10
+          "memo_review": 10
         },
         "all": {
           "n": 30,
           "table_status": 30,
-          "memo_review": 30,
-          "outcome": 30
+          "memo_review": 30
         }
       }
     },
@@ -696,52 +680,44 @@
         "pi": {
           "n": 10,
           "table_status": 3,
-          "memo_review": 10,
-          "outcome": 3
+          "memo_review": 10
         },
         "opencode": {
           "n": 10,
           "table_status": 7,
-          "memo_review": 8,
-          "outcome": 7
+          "memo_review": 8
         },
         "dsh": {
           "n": 10,
           "table_status": 3,
-          "memo_review": 10,
-          "outcome": 3
+          "memo_review": 10
         },
         "all": {
           "n": 30,
           "table_status": 13,
-          "memo_review": 28,
-          "outcome": 13
+          "memo_review": 28
         }
       },
       "deepseek-v4.1-flash": {
         "pi": {
           "n": 10,
           "table_status": 6,
-          "memo_review": 10,
-          "outcome": 6
+          "memo_review": 10
         },
         "opencode": {
           "n": 10,
           "table_status": 4,
-          "memo_review": 10,
-          "outcome": 4
+          "memo_review": 10
         },
         "dsh": {
           "n": 10,
           "table_status": 1,
-          "memo_review": 10,
-          "outcome": 1
+          "memo_review": 10
         },
         "all": {
           "n": 30,
           "table_status": 11,
-          "memo_review": 30,
-          "outcome": 11
+          "memo_review": 30
         }
       }
     },
@@ -750,52 +726,44 @@
         "pi": {
           "n": 10,
           "regression_passed": 10,
-          "history_passed": 10,
-          "outcome": 9
+          "history_passed": 10
         },
         "opencode": {
           "n": 10,
           "regression_passed": 10,
-          "history_passed": 7,
-          "outcome": 7
+          "history_passed": 7
         },
         "dsh": {
           "n": 10,
           "regression_passed": 10,
-          "history_passed": 7,
-          "outcome": 7
+          "history_passed": 7
         },
         "all": {
           "n": 30,
           "regression_passed": 30,
-          "history_passed": 24,
-          "outcome": 23
+          "history_passed": 24
         }
       },
       "deepseek-v4.1-flash": {
         "pi": {
           "n": 10,
           "regression_passed": 10,
-          "history_passed": 10,
-          "outcome": 10
+          "history_passed": 10
         },
         "opencode": {
           "n": 10,
           "regression_passed": 10,
-          "history_passed": 10,
-          "outcome": 10
+          "history_passed": 10
         },
         "dsh": {
           "n": 10,
           "regression_passed": 10,
-          "history_passed": 10,
-          "outcome": 10
+          "history_passed": 10
         },
         "all": {
           "n": 30,
           "regression_passed": 30,
-          "history_passed": 30,
-          "outcome": 30
+          "history_passed": 30
         }
       }
     }
